@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-socialmaker",
+  "version": "1.0.0",
+  "description": "WhatsApp Business for creators and small businesses (EN, ES, PT, FR): greeting and away messages, quick replies, answers to 'how much?', menus with buttons, follow-ups, message templates that Meta approves, status, broadcasts and catalog. With the SocialMaker connector, Claude builds the keyword replies, menus and templates on your own number, with Meta's official connection.",
+  "author": {
+    "name": "Andros Blandon",
+    "url": "https://socialmaker.ai"
+  },
+  "homepage": "https://github.com/androskent-cell/whatsapp-claude-skill",
+  "repository": "https://github.com/androskent-cell/whatsapp-claude-skill",
+  "license": "MIT",
+  "keywords": ["whatsapp", "whatsapp-business", "templates", "automation", "chatbot", "menu", "buttons", "spanish", "espanol", "portugues", "socialmaker"]
+}

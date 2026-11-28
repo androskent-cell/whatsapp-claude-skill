@@ -1,0 +1,15 @@
+{
+  "name": "socialmaker-whatsapp",
+  "description": "WhatsApp Business skill for creators and small businesses, in English, Spanish, Portuguese and French, connected to SocialMaker.",
+  "owner": {
+    "name": "Andros Blandon"
+  },
+  "plugins": [
+    {
+      "name": "whatsapp-socialmaker",
+      "source": ".",
+      "description": "Replies, menus with buttons, follow-ups, message templates Meta approves, status and catalog for WhatsApp Business (EN, ES, PT, FR). With SocialMaker connected, Claude creates the WhatsApp automations and templates on your own number.",
+      "version": "1.0.0"
+    }
+  ]
+}
